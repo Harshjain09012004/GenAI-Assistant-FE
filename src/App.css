@@ -1,0 +1,67 @@
+.App{
+    width: 99vw;
+    justify-items: center;
+}
+.Chatbot-Section{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    place-items: center;
+    justify-content: space-between;
+    width: 70vw;
+    height: 95vh;
+}
+.Output-Section{
+    border: 2px solid rgb(198, 198, 198);
+    border-radius: 5px;
+    padding: 20px;
+    width: 100%;
+    overflow: scroll;
+    overflow-x: hidden;
+    font-size: larg;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgba(252, 251, 255, 0.71);
+}
+.Output-Error-Section {
+    border: 2px solid rgb(198, 198, 198);
+    width: 100%;
+    border-radius: 5px;
+    padding: 4px;
+    font-size: larg;
+    color: rgb(224, 64, 64);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.Input-Section{
+    display: flex;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    flex-direction: column;
+    gap: 15px;
+    justify-items: center;
+}
+input{
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 10px;
+    outline: none;
+    border:1px solid rgb(161, 161, 161)
+}
+button{
+    border-radius: 10px;
+    border-color: aliceblue;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: coral;
+    padding: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+button:hover{
+    background-color: rgb(110, 81, 225);
+}
+
+button:active{
+    transform: scale(1.01);
+    transition:all;
+}
